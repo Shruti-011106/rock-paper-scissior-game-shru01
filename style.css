@@ -1,0 +1,162 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color:#081b31;
+}
+
+/* Heading */
+
+h1{
+    color:white;
+    text-align:center;
+    margin-top:2rem;
+    font-size:3rem;
+    font-weight:800;
+}
+
+/* Choices */
+
+.choices{
+    display:flex;
+    justify-content:center;
+    gap:4rem;
+    margin-top:4rem;
+}
+
+.choice{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.choice:hover{
+    background-color:green;
+    transform:scale(1.05);
+}
+
+img{
+    width:190px;
+    height:190px;
+    object-fit:cover;
+    border-radius:50%;
+    border:2px solid white;
+}
+
+/* Score Board */
+
+.score-board{
+    display:flex;
+    justify-content:center;
+    gap:6rem;
+    margin-top:4rem;
+    color:white;
+}
+
+.score-card{
+    text-align:center;
+}
+
+.score{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.label{
+    font-size:1.5rem;
+}
+
+/* Buttons */
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+    margin-top:3rem;
+}
+
+.controls button{
+    padding:0.8rem 1.5rem;
+    border:none;
+    border-radius:10px;
+    font-size:1.1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.controls button:hover{
+    transform:scale(1.05);
+}
+
+#start-btn{
+    background-color:green;
+    color:white;
+}
+
+#restart-btn{
+    background-color:orange;
+    color:white;
+}
+
+#stop-btn{
+    background-color:red;
+    color:white;
+}
+
+/* Message */
+
+.msg-container{
+    text-align:center;
+    margin-top:4rem;
+}
+
+.msg{
+    display:inline-block;
+    padding:1rem 2rem;
+    background:white;
+    color:#081b31;
+    border-radius:1rem;
+    font-size:2rem;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .choices{
+        flex-direction:column;
+        align-items:center;
+        gap:2rem;
+    }
+
+    .score-board{
+        gap:3rem;
+    }
+
+    img{
+        width:150px;
+        height:150px;
+    }
+
+    .choice{
+        width:160px;
+        height:160px;
+    }
+
+    .msg{
+        font-size:1.4rem;
+    }
+}
